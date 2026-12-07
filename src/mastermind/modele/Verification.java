@@ -18,24 +18,13 @@ public class Verification {
         System.out.println(Combinaison.COULEURS.indexOf("B"));
         System.out.println(Combinaison.COULEURS.indexOf("M"));
         System.out.println(Combinaison.COULEURS.indexOf("X"));
+        System.out.println(Combinaison.estValide("r b r v"));
     }
-        public static String normaliser(String saisie) {
+
+    public static String normaliser(String saisie) {
         if (saisie == null) {
             return "";
         }
-        return saisie.replace(" ", "").toUpperCase();
-    }
-
-    public static boolean estValide(String saisie) {
-        String s = normaliser(saisie);
-        if (s.length() != 4) {
-            return false;
-        }
-        for (int i = 0; i < s.length(); i++) {
-            if (COULEURS.indexOf(s.charAt(i)) < 0) {
-                return false;
-            }
-        }
-        return true;
+        return null;
     }
 }
