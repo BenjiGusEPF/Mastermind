@@ -11,6 +11,7 @@ package mastermind.ihm;
 
  
 
+
 import javax.swing.*;
 import java.awt.*;
 
@@ -18,7 +19,7 @@ public class PionGraphique extends JLabel {
 
     public PionGraphique() {
         super("", SwingConstants.CENTER);
-        setOpaque(true); // sans ça, le fond coloré ne s'affiche pas
+        setOpaque(true);
         setPreferredSize(new Dimension(42, 30));
         setBorder(BorderFactory.createLineBorder(Color.LIGHT_GRAY));
         afficher("");
@@ -47,4 +48,3 @@ public class PionGraphique extends JLabel {
         setBackground(fond(code));
     }
 }
-
