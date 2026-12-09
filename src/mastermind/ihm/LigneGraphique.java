@@ -12,7 +12,7 @@ package mastermind.ihm;
 import java.awt.GridLayout;
 import javax.swing.*;
 
-//import mastermind.modele.Essai;
+import mastermind.modele.Essai;
 
 public class LigneGraphique extends JPanel {
 private final PionGraphique[] pions = new PionGraphique[4];
@@ -28,7 +28,7 @@ add(pions[i]);
 add(bp);
 add(mp);
 }
-/*public void afficher(Essai essai) {
+public void afficher(Essai essai) {
 for (int i = 0; i < pions.length; i++) {
 String code = essai == null ? "" : essai.getProposition().couleurA(i);
 pions[i].afficher(code);
@@ -37,5 +37,5 @@ bp.setText(essai == null ? "-"
 : String.valueOf(essai.getResultat().getBienPlaces()));
 mp.setText(essai == null ? "-"
 : String.valueOf(essai.getResultat().getMalPlaces()));
-}*/
+}
 }
