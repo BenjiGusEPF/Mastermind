@@ -40,7 +40,6 @@ public class Combinaison {
         return saisie.replace(" ", "").toUpperCase();
     }
 
-
     public static Combinaison tirer(Random hasard) {
         StringBuilder sb = new StringBuilder();
         for (int i = 0; i < 4; i++) {
@@ -49,3 +48,5 @@ public class Combinaison {
         return new Combinaison(sb.toString());
     }
 }
+    
+     

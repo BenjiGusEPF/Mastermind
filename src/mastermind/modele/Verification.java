@@ -3,6 +3,7 @@ package mastermind.modele;
 import java.util.Random;
 import static mastermind.modele.Combinaison.COULEURS;
 import static mastermind.modele.Combinaison.normaliser;
+import static mastermind.modele.Evaluateur.evaluer;
 
 public class Verification {
 
@@ -43,6 +44,11 @@ public class Verification {
         Combinaison t2 = Combinaison.tirer(g2);
         System.out.println(t1.getCode().equals(t2.getCode())
                 + " / " + Combinaison.estValide(t1.getCode()));
+        
+        
+        Combinaison secret = new Combinaison("RBRV");
+        Combinaison proposition = new Combinaison("BRRR");
+        Evaluateur.evaluer(secret, proposition);
     }
 
     public static boolean estValide(String saisie) {
@@ -57,4 +63,5 @@ public class Verification {
         }
         return true;
     }
+
 }
