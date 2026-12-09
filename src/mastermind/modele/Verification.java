@@ -1,6 +1,8 @@
 package mastermind.modele;
 
 import java.util.Random;
+import static mastermind.modele.Combinaison.COULEURS;
+import static mastermind.modele.Combinaison.normaliser;
 
 public class Verification {
 
@@ -41,5 +43,18 @@ public class Verification {
         Combinaison t2 = Combinaison.tirer(g2);
         System.out.println(t1.getCode().equals(t2.getCode())
                 + " / " + Combinaison.estValide(t1.getCode()));
+    }
+
+    public static boolean estValide(String saisie) {
+        String s = normaliser(saisie);
+        if (s.length() != 4) {
+            return false;
+        }
+        for (int i = 0; i < s.length(); i++) {
+            if (COULEURS.indexOf(s.charAt(i)) < 0) {
+                return false;
+            }
+        }
+        return true;
     }
 }
