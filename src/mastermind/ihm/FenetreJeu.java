@@ -33,6 +33,11 @@ public class FenetreJeu extends javax.swing.JFrame {
         jLabel1 = new javax.swing.JLabel();
         zoneBrouillon = new javax.swing.JPanel();
         jLabel2 = new javax.swing.JLabel();
+        lblEtat = new javax.swing.JLabel();
+        lblSecret = new javax.swing.JLabel();
+        btnRetirer = new javax.swing.JButton();
+        btnValider = new javax.swing.JButton();
+        btnRejouer = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setTitle("mastermind");
@@ -98,8 +103,33 @@ public class FenetreJeu extends javax.swing.JFrame {
 
         getContentPane().add(zoneBrouillon, new org.netbeans.lib.awtextra.AbsoluteConstraints(510, 140, 280, 40));
 
+        lblEtat.setText("Victoire en 10 essais");
+        getContentPane().add(lblEtat, new org.netbeans.lib.awtextra.AbsoluteConstraints(730, 210, -1, -1));
+
+        lblSecret.setText("Secret : R B R V");
+        getContentPane().add(lblSecret, new org.netbeans.lib.awtextra.AbsoluteConstraints(750, 230, -1, -1));
+
+        btnRetirer.setText("Retirer le dernier");
+        btnRetirer.addActionListener(this::btnRetirerActionPerformed);
+        getContentPane().add(btnRetirer, new org.netbeans.lib.awtextra.AbsoluteConstraints(520, 240, -1, -1));
+
+        btnValider.setText("Valider");
+        btnValider.addActionListener(this::btnValiderActionPerformed);
+        getContentPane().add(btnValider, new org.netbeans.lib.awtextra.AbsoluteConstraints(520, 280, -1, -1));
+
+        btnRejouer.setText("Rejouer");
+        getContentPane().add(btnRejouer, new org.netbeans.lib.awtextra.AbsoluteConstraints(520, 320, -1, -1));
+
         pack();
     }// </editor-fold>//GEN-END:initComponents
+
+    private void btnRetirerActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnRetirerActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnRetirerActionPerformed
+
+    private void btnValiderActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnValiderActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnValiderActionPerformed
 
     /**
      * @param args the command line arguments
@@ -127,8 +157,13 @@ public class FenetreJeu extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton btnRejouer;
+    private javax.swing.JButton btnRetirer;
+    private javax.swing.JButton btnValider;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
+    private javax.swing.JLabel lblEtat;
+    private javax.swing.JLabel lblSecret;
     private javax.swing.JPanel zoneBrouillon;
     private javax.swing.JPanel zoneCouleur;
     private javax.swing.JPanel zonePlateau;
