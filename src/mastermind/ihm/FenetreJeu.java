@@ -28,26 +28,75 @@ public class FenetreJeu extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        jPanel1 = new javax.swing.JPanel();
+        zonePlateau = new javax.swing.JPanel();
+        zoneCouleur = new javax.swing.JPanel();
+        jLabel1 = new javax.swing.JLabel();
+        zoneBrouillon = new javax.swing.JPanel();
+        jLabel2 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setTitle("mastermind");
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jPanel1.setBackground(new java.awt.Color(51, 255, 102));
+        zonePlateau.setBackground(new java.awt.Color(51, 255, 102));
 
-        javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
-        jPanel1.setLayout(jPanel1Layout);
-        jPanel1Layout.setHorizontalGroup(
-            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+        javax.swing.GroupLayout zonePlateauLayout = new javax.swing.GroupLayout(zonePlateau);
+        zonePlateau.setLayout(zonePlateauLayout);
+        zonePlateauLayout.setHorizontalGroup(
+            zonePlateauLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGap(0, 470, Short.MAX_VALUE)
         );
-        jPanel1Layout.setVerticalGroup(
-            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+        zonePlateauLayout.setVerticalGroup(
+            zonePlateauLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGap(0, 450, Short.MAX_VALUE)
         );
 
-        getContentPane().add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 30, 470, 450));
+        getContentPane().add(zonePlateau, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 30, 470, 450));
+
+        zoneCouleur.setBackground(new java.awt.Color(255, 153, 51));
+        zoneCouleur.setToolTipText("");
+
+        jLabel1.setText("Couleurs");
+
+        javax.swing.GroupLayout zoneCouleurLayout = new javax.swing.GroupLayout(zoneCouleur);
+        zoneCouleur.setLayout(zoneCouleurLayout);
+        zoneCouleurLayout.setHorizontalGroup(
+            zoneCouleurLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(zoneCouleurLayout.createSequentialGroup()
+                .addGap(102, 102, 102)
+                .addComponent(jLabel1, javax.swing.GroupLayout.PREFERRED_SIZE, 70, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(108, Short.MAX_VALUE))
+        );
+        zoneCouleurLayout.setVerticalGroup(
+            zoneCouleurLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(zoneCouleurLayout.createSequentialGroup()
+                .addComponent(jLabel1)
+                .addGap(0, 64, Short.MAX_VALUE))
+        );
+
+        getContentPane().add(zoneCouleur, new org.netbeans.lib.awtextra.AbsoluteConstraints(510, 30, 280, 80));
+
+        zoneBrouillon.setBackground(new java.awt.Color(204, 102, 255));
+
+        jLabel2.setText("Proposition en préparation");
+
+        javax.swing.GroupLayout zoneBrouillonLayout = new javax.swing.GroupLayout(zoneBrouillon);
+        zoneBrouillon.setLayout(zoneBrouillonLayout);
+        zoneBrouillonLayout.setHorizontalGroup(
+            zoneBrouillonLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(zoneBrouillonLayout.createSequentialGroup()
+                .addGap(47, 47, 47)
+                .addComponent(jLabel2, javax.swing.GroupLayout.PREFERRED_SIZE, 154, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(79, Short.MAX_VALUE))
+        );
+        zoneBrouillonLayout.setVerticalGroup(
+            zoneBrouillonLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(zoneBrouillonLayout.createSequentialGroup()
+                .addComponent(jLabel2)
+                .addGap(0, 24, Short.MAX_VALUE))
+        );
+
+        getContentPane().add(zoneBrouillon, new org.netbeans.lib.awtextra.AbsoluteConstraints(510, 140, 280, 40));
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
@@ -78,6 +127,10 @@ public class FenetreJeu extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JPanel jPanel1;
+    private javax.swing.JLabel jLabel1;
+    private javax.swing.JLabel jLabel2;
+    private javax.swing.JPanel zoneBrouillon;
+    private javax.swing.JPanel zoneCouleur;
+    private javax.swing.JPanel zonePlateau;
     // End of variables declaration//GEN-END:variables
 }
