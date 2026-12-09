@@ -1,30 +1,60 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package mastermind.modele;
 
+import java.util.Random;
 import static mastermind.modele.Combinaison.COULEURS;
+import static mastermind.modele.Combinaison.normaliser;
 
-/**
- *
- * @author mstar
- */
 public class Verification {
 
     public static void main(String[] args) {
+
+        // Test 1 : repérer les couleurs autorisées
+        // Attendu : R, M, 1, 5, -1
+        System.out.println("--- Couleurs autorisées ---");
         System.out.println(Combinaison.COULEURS.charAt(0));
         System.out.println(Combinaison.COULEURS.charAt(5));
         System.out.println(Combinaison.COULEURS.indexOf("B"));
         System.out.println(Combinaison.COULEURS.indexOf("M"));
         System.out.println(Combinaison.COULEURS.indexOf("X"));
+
+        // Test 2 : accepter ou refuser
+        // Attendu : true, true, false, false, false, false
+        System.out.println("--- estValide ---");
         System.out.println(Combinaison.estValide("r b r v"));
+        System.out.println(Combinaison.estValide("RRRR"));
+        System.out.println(Combinaison.estValide("RBR"));
+        System.out.println(Combinaison.estValide("RBRVX"));
+        System.out.println(Combinaison.estValide("R ?RV"));
+        System.out.println(Combinaison.estValide(""));
+
+        // Test 3 : lire les positions
+        // Attendu : R B R V
+        System.out.println("--- Positions ---");
+        Combinaison c = new Combinaison(Combinaison.normaliser("r b r v"));
+        System.out.println(c.couleurA(0) + " " + c.couleurA(1) + " "
+                + c.couleurA(2) + " " + c.couleurA(3));
+
+        // Test 4 : reproduire un tirage
+        // Attendu : true / true
+        System.out.println("--- Tirage reproductible ---");
+        Random g1 = new Random(12);
+        Random g2 = new Random(12);
+        Combinaison t1 = Combinaison.tirer(g1);
+        Combinaison t2 = Combinaison.tirer(g2);
+        System.out.println(t1.getCode().equals(t2.getCode())
+                + " / " + Combinaison.estValide(t1.getCode()));
     }
 
-    public static String normaliser(String saisie) {
-        if (saisie == null) {
-            return "";
+    public static boolean estValide(String saisie) {
+        String s = normaliser(saisie);
+        if (s.length() != 4) {
+            return false;
         }
-        return null;
+        for (int i = 0; i < s.length(); i++) {
+            if (COULEURS.indexOf(s.charAt(i)) < 0) {
+                return false;
+            }
+        }
+        return true;
     }
 }
