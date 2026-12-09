@@ -11,7 +11,7 @@ package mastermind.ihm;
 
 import java.awt.GridLayout;
 import javax.swing.*;
-import mastermind.modele.Essai;
+import mastermind.modele.*;
 public class LigneGraphique extends JPanel {
 private final PionGraphique[] pions = new PionGraphique[4];
 private final JLabel bp = new JLabel("-", SwingConstants.CENTER);
